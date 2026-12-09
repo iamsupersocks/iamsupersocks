@@ -5,9 +5,9 @@
   <img src="assets/turbine-light.gif" alt="ASCII wind turbine" width="230" align="right">
 </picture>
 
-[X](https://x.com/iamsupersocks) · [Website](https://iamsupersocks.com) · [WattsElse](https://wattselse.com)
+[X @iamsupersocks](https://x.com/iamsupersocks) · [Website](https://iamsupersocks.com) · [WattsElse](https://wattselse.com)
 
-Energy engineer. I work on industrial heat-to-power by day and build AI agents, open-model setups and engineering software the rest of the time.
+Energy engineer. I work in waste heat recovery by day and build AI agents, open-model setups and engineering software the rest of the time.
 
 **Now**
 
@@ -18,8 +18,8 @@ Energy engineer. I work on industrial heat-to-power by day and build AI agents, 
 
 ## Experience
 
-**Industrial heat recovery** · ORC engineering · present\
-Sizing Organic Rankine Cycle modules that turn waste heat from heavy industry into electricity, worldwide: glass and cement plants, steel mills, refineries, engine and gas turbine exhaust. Heat-source data in, module configuration and net output out.
+**Waste heat recovery** · present\
+Sizing modules that turn waste heat from heavy industry into electricity, worldwide: glass and cement plants, steel mills, refineries, engine and gas turbine exhaust. Heat-source data in, module configuration and net output out.
 
 **[WattsElse](https://wattselse.com)** · Founder\
 Energy and HVAC media, tools and software: news monitoring, energy-efficiency subsidies, a technology library, and a calculation engine for engineers who are tired of fragile spreadsheets.
@@ -46,7 +46,7 @@ AI signal intelligence: public AI news streams in, ranked signals and weekly bri
 
 ## What I work with
 
-- **Engineering:** thermodynamics, ORC and heat recovery, HVAC and psychrometrics, equation-based modelling
+- **Engineering:** thermodynamics, waste heat recovery, HVAC and psychrometrics, equation-based modelling
 - **Code:** Python, Flask, JavaScript
 - **Agents:** Claude Code, Codex, Hermes, MCP servers, OAuth gateways
 - **Infra:** Linux self-hosting, local open-weight models, Obsidian as a shared memory for agents
