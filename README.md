@@ -44,9 +44,6 @@ A self-hosted OAuth MCP gateway that lets Grok Bot hand questions to a Hermes ag
 **[LLMgram](https://llmgram.app)** · [OSS demo](https://github.com/iamsupersocks/llmgram-oss)\
 AI signal intelligence: public AI news streams in, ranked signals and weekly briefs out.
 
-**[WattsMonde](https://github.com/iamsupersocks/wattsmonde-oss)**\
-An interactive globe for exploring energy companies, projects and market signals from your own datasets.
-
 ## What I work with
 
 - **Engineering:** thermodynamics, ORC and heat recovery, HVAC and psychrometrics, equation-based modelling
